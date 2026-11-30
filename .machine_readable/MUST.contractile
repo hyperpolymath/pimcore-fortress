@@ -46,7 +46,7 @@
     (must "no new TypeScript files")
     (must "no new Python files")
     (must "no new Go files")
-    (must "no npm/yarn dependencies — Bun first, with pnpm as fallback")
+    (must "Bun and bun.lock are the sole dependency management and lockfile path; no npm, yarn, or pnpm fallback")
 
     ; Dangerous patterns
     (must "no believe_me (Idris2)")

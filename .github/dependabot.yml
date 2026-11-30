@@ -40,13 +40,7 @@ updates:
       interval: "weekly"
     open-pull-requests-limit: 3
 
-  # Node.js/npm
-  - package-ecosystem: "npm"
-    directory: "/"
-    multi-ecosystem-group: "js-locks"
-    patterns: ["*"]
-
-  # Bun (bun.lock): in the js-locks group with npm, so one PR moves package.json and bun.lock together
+  # Bun: update package.json and bun.lock together
   - package-ecosystem: "bun"
     directory: "/"
     multi-ecosystem-group: "js-locks"
