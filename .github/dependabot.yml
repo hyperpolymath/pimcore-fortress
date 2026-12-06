@@ -3,6 +3,12 @@
 # Covers common ecosystems - remove unused ones for your project
 
 version: 2
+
+multi-ecosystem-groups:
+  js-locks:
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 3
 updates:
   # GitHub Actions - always include
   - package-ecosystem: "github-actions"
@@ -34,12 +40,11 @@ updates:
       interval: "weekly"
     open-pull-requests-limit: 3
 
-  # Node.js/npm
-  - package-ecosystem: "npm"
+  # Bun: update package.json and bun.lock together
+  - package-ecosystem: "bun"
     directory: "/"
-    schedule:
-      interval: "weekly"
-    open-pull-requests-limit: 3
+    multi-ecosystem-group: "js-locks"
+    patterns: ["*"]
 
   # Python/pip
   - package-ecosystem: "pip"
