@@ -13,7 +13,7 @@
     "prefer-stable": true,
     "require": {
         "php": ">=8.3",
-        "pimcore/pimcore": "^11.4",
+        "pimcore/pimcore": "^12.3.10",
         "pimcore/admin-ui-classic-bundle": "^1.6",
         "pimcore/data-hub": "^1.5",
         "pimcore/customer-data-framework": "^4.3",
